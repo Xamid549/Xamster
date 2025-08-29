@@ -1,0 +1,255 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+.container {
+  max-width: 1220px;
+  margin: 0 auto;
+}
+.phone {
+  background: #2c2f35;
+  width: 450px;
+  height: 826px;
+  border-radius: 50px;
+  margin: 0 auto;
+  margin-top: 100px;
+  margin-bottom: 100px;
+}
+.ham {
+  font-family: Proxima Nova;
+  font-weight: 600;
+  font-style: Semibold;
+  font-size: 16px;
+  padding-top: 40px;
+  padding-bottom: 56px;
+  line-height: 110.00000000000001%;
+  letter-spacing: -2%;
+  color: #ffffff;
+  text-align: center;
+}
+.imgt {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.click {
+  width: 117px;
+  background: #32363c;
+  height: 50px;
+  border-radius: 10px;
+  gap: 7px;
+  padding-right: 30px;
+  padding-bottom: 8px;
+  padding-left: 30px;
+}
+.ea {
+  font-family: Roboto;
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 11px;
+  padding-top: 8px;
+  padding-bottom: 5 px;
+  width: 57px;
+  line-height: 110.00000000000001%;
+  letter-spacing: -2%;
+  text-align: center;
+  color: #f79841;
+}
+.num {
+  font-family: Roboto;
+  font-weight: 600;
+  font-style: SemiBold;
+  font-size: 11px;
+  line-height: 110.00000000000001%;
+  letter-spacing: -2%;
+  color: #ffffff;
+}
+.coin {
+  color: #6f72e2;
+  width: 78px;
+  font-family: Roboto;
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 11px;
+  line-height: 110.00000000000001%;
+  letter-spacing: -2%;
+}
+.level {
+  width: 117px;
+  background: #32363c;
+  height: 50px;
+  border-radius: 10px;
+  padding-top: 8px;
+  gap: 7px;
+  padding-right: 30px;
+  padding-bottom: 8px;
+  padding-left: 30px;
+  margin-left: 30px;
+}
+.value {
+  font-family: Roboto;
+  font-weight: 600;
+  font-style: SemiBold;
+  font-size: 11px;
+  line-height: 110.00000000000001%;
+  letter-spacing: -2%;
+  text-align: center;
+  color: #ffffff;
+  padding-top: 7px;
+  padding-bottom: 11px;
+}
+.pribil {
+  font-family: Roboto;
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 11px;
+  line-height: 110.00000000000001%;
+  letter-spacing: -2%;
+  color: #84cb69;
+  width: 69px;
+  padding-top: 8px;
+}
+.a {
+  font-family: Roboto;
+  font-weight: 600;
+  font-style: SemiBold;
+  font-size: 11px;
+  line-height: 110.00000000000001%;
+  letter-spacing: -2%;
+  color: #ffffff;
+}
+.hourp {
+  display: flex;
+  align-items: center;
+  padding-top: 5px;
+}
+.hourc {
+  width: 117px;
+  background: #32363c;
+  height: 50px;
+  border-radius: 10px;
+  gap: 7px;
+  padding-right: 30px;
+  padding-bottom: 8px;
+  padding-left: 30px;
+  margin-left: 30px;
+}
+.uptade {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+}
+.allcoin {
+  font-family: Roboto;
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 40px;
+  line-height: 110.00000000000001%;
+  letter-spacing: -2%;
+  color: #fffefd;
+}
+.allc {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-top: 38px;
+  gap: 4px;
+}
+
+.imgdiv {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-top: 44px;
+  position: relative;
+}
+
+
+
+.ee {
+  font-family: Roboto;
+  font-weight: 600;
+  font-style: SemiBold;
+  font-size: 14px;
+  line-height: 110.00000000000001%;
+  letter-spacing: -2%;
+  color: #ffffff;
+}
+.ediv {
+  display: flex;
+  align-items: center;
+  padding-top: 71px;
+  padding-left: 60px;
+  justify-content: space-around;
+  gap: 110px;
+}
+.ee {
+  display: flex;
+  align-items: center;
+}
+.boo {
+  font-family: Roboto;
+  font-weight: 600;
+  font-style: SemiBold;
+  font-size: 14px;
+  line-height: 110.00000000000001%;
+  letter-spacing: -2%;
+  color: #ffffff;
+}
+.text {
+  display: flex;
+  align-items: center;
+}
+.ex {
+  font-family: Roboto;
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 9px;
+  line-height: 110.00000000000001%;
+  letter-spacing: 0%;
+  color: #ffffff;
+}
+.ota {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  justify-content: center;
+  width: 368px;
+  background: #32363cb2;
+  border-radius: 12px;
+  margin: 0 auto;
+  margin-top: 22px;
+  height: 60px;
+}
+
+.sichqon{
+  background-color: inherit;
+  border: none;
+  
+}
+
+.sichqon:active{
+  transform: scale(1.01);
+}
+
+
+.floating-plus {
+  position: absolute;
+  color: red;
+  font-size: 20px;
+  font-weight: bold;
+  animation: floatUp 1s ease-out forwards;
+  pointer-events: none; /* klikni to'smasin */
+}
+
+@keyframes floatUp {
+  0% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-50px);
+  }
+}
